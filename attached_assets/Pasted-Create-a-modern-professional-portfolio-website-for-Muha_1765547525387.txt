@@ -1,0 +1,155 @@
+Create a modern, professional portfolio website for Muhammad Sabeeh Safdar, a PHP Laravel Developer with 2+ years of experience. The design should be clean, responsive, and visually appealing, using a tech-friendly theme. Include the following sections and content:
+
+1. Hero Section
+
+Name: Muhammad Sabeeh Safdar
+
+Title: PHP Laravel Developer
+
+Short tagline: “Building scalable, efficient, and user-centric web applications with Laravel.”
+
+Buttons: Download CV, View Projects, Contact Me
+
+Add a tech-themed background or minimal gradient.
+
+2. About Me Section
+
+Summarize as:
+
+“Results-driven PHP Laravel Developer with 2+ years of experience building high-performance web applications. Skilled in Laravel, RESTful APIs, MySQL/PostgreSQL, authentication systems, payment gateways, and clean code architecture. Strong in frontend technologies like Blade, Bootstrap, Tailwind, JavaScript, and AJAX. Known for collaboration, debugging, scalable design, and delivering optimized solutions.”
+
+3. Skills Section
+
+Group skills into categories:
+
+Languages & Frameworks:
+PHP, Laravel, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS
+
+Backend & Tools:
+RESTful APIs, MVC, AJAX, Laravel Sanctum, Jetstream, JWT, Payment Gateway Integration
+
+Databases & Version Control:
+MySQL, PostgreSQL, Git, GitHub, Composer
+
+Soft Skills:
+Problem-Solving, Time Management, Analytical Thinking, Collaboration, Communication
+
+4. Professional Experience Section
+
+Include two job entries:
+
+Novatore Solutions — Associate PHP Laravel Developer (Jun 2025 – Present)
+
+Improved system uptime by 30% and user satisfaction by 15%.
+
+Reduced query response time by 20% through DB optimization.
+
+Integrated Stripe/PayPal, boosting revenue by 15%.
+
+Improved UX by 25% with AJAX + optimized Blade templates.
+
+Implemented authentication using Sanctum & JWT, reducing unauthorized access by 50%.
+
+Mentored junior developers, improving code quality by 10%.
+
+Enhanced SEO performance, increasing organic traffic by 18%.
+
+Created custom activity logging system for analytics.
+
+Blue Horn Technologies — PHP Laravel Developer (May 2024 – May 2025)
+
+Built several Laravel applications with clean, reusable code.
+
+Reduced auth failures by 40% using Jetstream/Sanctum.
+
+Developed REST APIs for 3 applications, enabling mobile integration.
+
+Built complete admin panel for Play Badminton, reducing admin time by 35%.
+
+Implemented queue jobs & email notifications.
+
+Improved debugging efficiency by reducing incident resolution time by 25%.
+
+5. Projects Section
+
+Show projects in card layout with links:
+
+The Legisnation
+Admin panel for policy innovation; dynamic forms; ChatGPT integration for structured drafts.
+
+Saakin – Real Estate Directory
+Skipcash payment integration; recurring payments; SEO optimization boosting traffic by 15%.
+
+Play-Badminton Admin Panel
+Event management system; match result management; streamlined manual workflows.
+
+KidsTimeOut – Attractions API
+Built RESTful APIs for registration and search; seamless backend–frontend integration.
+
+SmileSizter – Classified Ads Platform
+APIs for ad management, real-time chat, Google login integration.
+
+Provide project links exactly as:
+
+thelegisnation.com/login
+
+saakin.qa
+
+GitHub links for others.
+
+6. Education Section
+
+BS Computer Science (2017–2021)
+University of Agriculture Faisalabad — Pakistan
+
+7. Contact Section
+
+Include:
+
+Email: sabi.dev394@gmail.com
+
+Phone: 0306-1326394
+
+Location: Lahore, Pakistan
+
+LinkedIn: linkedin.com/in/msabeeh394
+
+GitHub: github.com/MrSabeeh394
+
+Add a contact form (name, email, message).
+
+8. Colors & Theme
+
+Use a modern developer portfolio theme:
+
+Shades of Blue / Purple / Dark Mode
+
+Clean typography
+
+Minimal icons
+
+9. Additional Features
+
+Animated smooth scrolling
+
+Dark/light mode toggle
+
+Sticky navbar
+
+Project filter (Laravel / APIs / Payment / Admin Panels)
+
+Mobile-first responsive layout
+
+10. Output Format
+
+Generate the full website layout, including:
+
+Text content
+
+Section structure
+
+Suggested images/icons
+
+Styling (if needed)
+
+Headline variations
